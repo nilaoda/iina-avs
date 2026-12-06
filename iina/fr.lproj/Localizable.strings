@@ -22,6 +22,13 @@
 "input.value_is_empty" = "La valeur ne peut être vide.";
 "input.already_exists" = "La valeur existe déjà.";
 
+// About Window
+"about.title" = "À propos";
+"about.license" = "Licence";
+"about.contributors" = "Contributeurs";
+"about.credits" = "Crédits";
+"about.crowdin" = "La localisation IINA est offerte depuis Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Éléments-clés";
 "guide.basic_settings" = "Réglages de base";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Délai des sous-titres secondaires : %@s en avance";
 "osd.sub_second_hidden" = "Sous-titres secondaires masqués";
 "osd.sub_second_pos" = "Position de sous-titre secondaire : %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Sous-titres secondaires visibles";
 "osd.mute" = "Son coupé";
 "osd.unmute" = "Son rétabli";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Lire en boucle le fichier uniquement";
 "osd.playlist_loop" = "Lire en boucle la liste de lecture";
 "osd.no_loop" = "Désactiver la lecture en boucle";
+"osd.screenshot.reveal" = "RÉVÉLER";
+"osd.screenshot.edit" = "ÉDITER";
+"osd.screenshot.delete" = "SUPPRIMER";
+"osd.sub_choose.prompt" = "Cliquez pour sélectionner les sous-titres à télécharger :";
+"osd.sub_choose.cancel" = "ANNULER";
+"osd.sub_choose.download" = "TÉLÉCHARGER";
 
 "preference.title" = "Préférences";
 "preference.general" = "Général";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "La dernière version est %@. Vous avez %@. Voulez-vous mettre à jour ?";
 "alert.plugin_permission" = "Ce module externe demande les autorisations suivantes. Veuillez les vérifier avant de continuer.";
 "alert.plugin_permission_added" = "Ce module externe demande les autorisations suivantes. Veuillez les vérifier avant de continuer.";
-"alert.install_plugin_macos_11.title" = "Installer un nouveau module externe depuis GitHub";
-"alert.install_plugin_macos_11.message" = "Utilisez le format utilisateur/dépôt ou entrez l'URL GitHub complète. La boutique de plugin n'est pas disponible sur macOS 11. Un système plus récent est recommandé pour la meilleure expérience.";
 
 "playlist.total_length" = "%@ au total";
 "playlist.total_length_with_selected" = "%@ sur %@ sélectionnés";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Configurer une touche";
 "keymapping.message" = "Appuyez sur la touche à configurer.";
+"keymapping.select_action" = "Sélectionnez une action :";
+"keymapping.enter_command" = "Ou entrez une commande mpv :";
 
 "filter.video_filters" = "Filtres vidéo";
 "filter.audio_filters" = "Filtres audio";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Pas de recherches récentes";
 "history_window.search.recents_title" = "Recherches récentes";
 "history_window.search.clear_recents" = "Enlever les récents";
+
+// Guide window
+"guide_window.website" = "Site internet";
+"guide_window.fail" = "Impossible de charger les éléments-clés. Veuillez visiter notre site https://iina.io pour plus d'informations.";
+"guide_window.continue" = "Continuer";
+
+// Font picker
+"font_picker.title" = "Choisissez une police";
+"font_picker.choose" = "Choisissez une police :";
+"font_picker.filter" = "Type à filtrer…";
+"font_picker.family" = "Famille";
+"font_picker.typeface" = "Police de caractères";
+"font_picker.preview" = "Aperçu";
+"font_picker.test" = "Test";
+"font_picker.other" = "Ou entrez le nom de la police :";
+"font_picker.cancel" = "Annuler";
+"font_picker.ok" = "OK";
 
 // Sidebar
 

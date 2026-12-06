@@ -22,6 +22,13 @@
 "input.value_is_empty" = "数值不能为空";
 "input.already_exists" = "值已经存在。";
 
+// About Window
+"about.title" = "关于";
+"about.license" = "许可证";
+"about.contributors" = "贡献者";
+"about.credits" = "第三方库开源许可";
+"about.crowdin" = "IINA 的本地化由 Crowdin 提供支持。";
+
 // Guide Window
 "guide.highlights" = "更新亮点";
 "guide.basic_settings" = "基本设置";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "二级字幕延迟：提前 %@ 秒";
 "osd.sub_second_hidden" = "隐藏二级字幕";
 "osd.sub_second_pos" = "二级字幕位置：%@";
+"osd.sub_second_scale" = "次要字幕缩放： %@x";
 "osd.sub_second_visible" = "开启二级字幕";
 "osd.mute" = "静音";
 "osd.unmute" = "取消静音";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "循环单个文件";
 "osd.playlist_loop" = "循环播放列表";
 "osd.no_loop" = "禁用循环";
+"osd.screenshot.reveal" = "查看";
+"osd.screenshot.edit" = "编辑";
+"osd.screenshot.delete" = "删除";
+"osd.sub_choose.prompt" = "请点击选择要下载的字幕：";
+"osd.sub_choose.cancel" = "取消";
+"osd.sub_choose.download" = "下載";
 
 "preference.title" = "偏好设置";
 "preference.general" = "通用";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "最新版本是 %@。您有 %@。您想要更新吗？";
 "alert.plugin_permission" = "此插件需要以下权限，请在继续之前检查。";
 "alert.plugin_permission_added" = "此次更新需要额外给予以下权限，请在继续之前检视。";
-"alert.install_plugin_macos_11.title" = "从GitHub安装插件";
-"alert.install_plugin_macos_11.message" = "请使用 user/repo 格式，或输入完整的 GitHub 网址。macOS 11 不支持插件商店。建议使用更新版本的系统以获得最佳体验。";
 
 "playlist.total_length" = "总计 %@";
 "playlist.total_length_with_selected" = "选中 %@ / %@";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "快捷键";
 "keymapping.message" = "请按任意键来开始录制。";
+"keymapping.select_action" = "选择操作：";
+"keymapping.enter_command" = "或输入 mpv 命令：";
 
 "filter.video_filters" = "视频滤镜";
 "filter.audio_filters" = "音频滤镜";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "无近期搜索记录";
 "history_window.search.recents_title" = "最近的搜索";
 "history_window.search.clear_recents" = "清除最近搜索";
+
+// Guide window
+"guide_window.website" = "网站";
+"guide_window.fail" = "加载失败。请访问我们的网站 https://iina.io 获取更多信息。";
+"guide_window.continue" = "继续";
+
+// Font picker
+"font_picker.title" = "选择字体";
+"font_picker.choose" = "选择字体：";
+"font_picker.filter" = "输入以筛选…";
+"font_picker.family" = "字体库";
+"font_picker.typeface" = "显示字型";
+"font_picker.preview" = "预览";
+"font_picker.test" = "测试";
+"font_picker.other" = "或输入字体名称：";
+"font_picker.cancel" = "取消";
+"font_picker.ok" = "确认";
 
 // Sidebar
 

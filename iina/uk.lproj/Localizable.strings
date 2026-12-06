@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Значення не може бути порожнім.";
 "input.already_exists" = "Значення вже існує.";
 
+// About Window
+"about.title" = "Про застосунок";
+"about.license" = "Ліцензія";
+"about.contributors" = "Учасники";
+"about.credits" = "Подяка";
+"about.crowdin" = "Локалізація IINA працює на основі Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Найважливіше";
 "guide.basic_settings" = "Основні параметри";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Затримка додаткових субтитрів: %@с раніше";
 "osd.sub_second_hidden" = "Додаткові субтитри приховані";
 "osd.sub_second_pos" = "Позиціювання додаткових субтитрів: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Додаткові субтитри видимі";
 "osd.mute" = "Заглушити";
 "osd.unmute" = "Зі звуком";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Повтор одного файлу";
 "osd.playlist_loop" = "Повтор плейлиста";
 "osd.no_loop" = "Вимкнути повторення";
+"osd.screenshot.reveal" = "ПОКАЗАТИ";
+"osd.screenshot.edit" = "ЗМІНИТИ";
+"osd.screenshot.delete" = "ВИДАЛИТИ";
+"osd.sub_choose.prompt" = "Будь ласка, клацніть, щоб обрати субтитри для завантаження:";
+"osd.sub_choose.cancel" = "СКАСУВАТИ";
+"osd.sub_choose.download" = "ЗАВАНТАЖИТИ";
 
 "preference.title" = "Параметри";
 "preference.general" = "Загальні";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "Найновіша версія %@. Ваша версія %@. Хотіли би ви оновити?";
 "alert.plugin_permission" = "Цей плагін потребує додаткових дозволів. Будь ласка, перегляньте їх, перш ніж продовжити.";
 "alert.plugin_permission_added" = "Це оновлення потребує додаткових дозволів. Будь ласка, перегляньте їх, перш ніж продовжити.";
-"alert.install_plugin_macos_11.title" = "Встановити плагін з GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "%@ загалом";
 "playlist.total_length_with_selected" = "%@ з %@ вибрано";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Призначення клавіш";
 "keymapping.message" = "Натисніть будь-яку клавішу для записування.";
+"keymapping.select_action" = "Оберіть дію:";
+"keymapping.enter_command" = "Або введіть команду mpv:";
 
 "filter.video_filters" = "Відеофільтри";
 "filter.audio_filters" = "Аудіофільтри";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Немає останніх запитів";
 "history_window.search.recents_title" = "Останні запити";
 "history_window.search.clear_recents" = "Видалити останні";
+
+// Guide window
+"guide_window.website" = "Вебсайт";
+"guide_window.fail" = "Не вдалося завантажити. Для додаткової інформації зайдіть на нашу сторінку https://iina.io.";
+"guide_window.continue" = "Продовжити";
+
+// Font picker
+"font_picker.title" = "Оберіть шрифт";
+"font_picker.choose" = "Оберіть шрифт:";
+"font_picker.filter" = "Фільтрувати…";
+"font_picker.family" = "Сімейство";
+"font_picker.typeface" = "Накреслення";
+"font_picker.preview" = "Перегляд";
+"font_picker.test" = "Тест";
+"font_picker.other" = "Або введіть назву шрифта:";
+"font_picker.cancel" = "Скасувати";
+"font_picker.ok" = "ОК";
 
 // Sidebar
 

@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Waarde kan nie leeg wees nie.";
 "input.already_exists" = "Waarde bestaan reeds.";
 
+// About Window
+"about.title" = "Oor";
+"about.license" = "Lisensie";
+"about.contributors" = "Bydraers";
+"about.credits" = "Erkenning";
+"about.crowdin" = "IINA-lokalisering word deur Crowdin aangedryf.";
+
 // Guide Window
 "guide.highlights" = "Hoogtepunte";
 "guide.basic_settings" = "Basiese instellings";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Sekondêreonderskrifvertraging: %@s vroeër";
 "osd.sub_second_hidden" = "Sekondêre onderskrifte is versteek";
 "osd.sub_second_pos" = "Sekondêreonderskfitposisie: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Sekondêre onderskrifte is sigbaar";
 "osd.mute" = "Demp";
 "osd.unmute" = "Ontdemp";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Herhaal enkele lêer";
 "osd.playlist_loop" = "Herhaal afspeellys";
 "osd.no_loop" = "Deaktiveer herhaling";
+"osd.screenshot.reveal" = "TOON";
+"osd.screenshot.edit" = "WYSIG";
+"osd.screenshot.delete" = "SKRAP";
+"osd.sub_choose.prompt" = "Klik om onderskrifte te kies om af te laai:";
+"osd.sub_choose.cancel" = "KANSELLEER";
+"osd.sub_choose.download" = "LAAI AF";
 
 "preference.title" = "Voorkeure";
 "preference.general" = "Algemeen";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "Die nuutste weergawe is %@. U het %@. Wil u bywerk?";
 "alert.plugin_permission" = "Die volgende toestemmings is nodig vir hierdie inprop. Hersien dit voordat u voortgaan.";
 "alert.plugin_permission_added" = "Bykomende toestemmings is nodig vir hierdie bywerking. Hersien dit voordat u voortgaan.";
-"alert.install_plugin_macos_11.title" = "Install plugin from GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "%@ in totaal";
 "playlist.total_length_with_selected" = "%@ van %@ geselekteer";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Sneltoetse";
 "keymapping.message" = "Druk enige toets om op te neem.";
+"keymapping.select_action" = "Kies aksie:";
+"keymapping.enter_command" = "Of voer mpv-bevel in:";
 
 "filter.video_filters" = "Videofilters";
 "filter.audio_filters" = "Oudiofilters";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Geen onlangse soektogte";
 "history_window.search.recents_title" = "Onlangse soektogte";
 "history_window.search.clear_recents" = "Wis onlangse";
+
+// Guide window
+"guide_window.website" = "Webwerf";
+"guide_window.fail" = "Kon nie hoogtepunte laai nie. Besoek ons webwerf https://iina.io vir meer inligting.";
+"guide_window.continue" = "Gaan voort";
+
+// Font picker
+"font_picker.title" = "Kies ’n lettertipe";
+"font_picker.choose" = "Kies ’n lettertipe:";
+"font_picker.filter" = "Tik om te filter…";
+"font_picker.family" = "Gesin";
+"font_picker.typeface" = "Karakterstyl";
+"font_picker.preview" = "Voorskou";
+"font_picker.test" = "Toets";
+"font_picker.other" = "Of voer die lettertipenaam in:";
+"font_picker.cancel" = "Kanselleer";
+"font_picker.ok" = "Goed";
 
 // Sidebar
 

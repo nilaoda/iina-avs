@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Value cannot be empty.";
 "input.already_exists" = "Value already exists.";
 
+// About Window
+"about.title" = "O programu";
+"about.license" = "Licenca";
+"about.contributors" = "Saradnici";
+"about.credits" = "Zasluge";
+"about.crowdin" = "IINA lokalizaciju omogućava Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Istaknuti sadržaj";
 "guide.basic_settings" = "Osnovne postavke";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Secondary Subtitle Delay: %@s Earlier";
 "osd.sub_second_hidden" = "Secondary Subtitles Hidden";
 "osd.sub_second_pos" = "Secondary Subtitle Position: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Secondary Subtitles Visible";
 "osd.mute" = "Isključi zvuk";
 "osd.unmute" = "Ponovo uključi zvuk";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Loop Single File";
 "osd.playlist_loop" = "Loop Playlist";
 "osd.no_loop" = "Disable Looping";
+"osd.screenshot.reveal" = "PRIKAŽI";
+"osd.screenshot.edit" = "UREDI";
+"osd.screenshot.delete" = "IZBRIŠI";
+"osd.sub_choose.prompt" = "Klikni za biranje titlova za preuzimanje:";
+"osd.sub_choose.cancel" = "OTKAŽI";
+"osd.sub_choose.download" = "PREUZMI";
 
 "preference.title" = "Željene postavke";
 "preference.general" = "Opšte postavke";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "Najnovija verzija je %@. Vi imate verziju %@. Da li želite da obavite ažuriranje?";
 "alert.plugin_permission" = "Ova dodatna komponenta iziskuje sledeće dozvole. Pregledajte ih pre nego što nastavite.";
 "alert.plugin_permission_added" = "Ovo ažuriranje iziskuje sledeće dozvole. Pregledajte ih pre nego što nastavite.";
-"alert.install_plugin_macos_11.title" = "Install plugin from GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "Ukupno %@";
 "playlist.total_length_with_selected" = "%@ od %@ izabranih";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Mapiranje tastera";
 "keymapping.message" = "Pritisnite bilo koji taster da biste snimili.";
+"keymapping.select_action" = "Izaberite radnju:";
+"keymapping.enter_command" = "Ili unesite naredbu za mpv:";
 
 "filter.video_filters" = "Video-filteri";
 "filter.audio_filters" = "Audio-filteri";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Nеma nеdavnih prеtraga";
 "history_window.search.recents_title" = "Nеdavnе prеtragе";
 "history_window.search.clear_recents" = "Obriši nedavne stavke";
+
+// Guide window
+"guide_window.website" = "Veb-sajt";
+"guide_window.fail" = "Učitavanje istaknutih sadržaja nije uspelo. Više informacija potražite na našem veb-sajtu: https://iina.io.";
+"guide_window.continue" = "Nastavi";
+
+// Font picker
+"font_picker.title" = "Odaberi font";
+"font_picker.choose" = "Odaberi font:";
+"font_picker.filter" = "Kucajte da biste filtrirali…";
+"font_picker.family" = "Porodica";
+"font_picker.typeface" = "Slovni oblik";
+"font_picker.preview" = "Pregled";
+"font_picker.test" = "Testiraj";
+"font_picker.other" = "Ili unesi naziv fonta:";
+"font_picker.cancel" = "Otkaži";
+"font_picker.ok" = "U redu";
 
 // Sidebar
 

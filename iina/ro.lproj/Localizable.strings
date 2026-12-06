@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Valoarea nu poate fi goală.";
 "input.already_exists" = "Valoarea deja există.";
 
+// About Window
+"about.title" = "Despre";
+"about.license" = "Licență";
+"about.contributors" = "Contribuitori";
+"about.credits" = "Mulțumiri";
+"about.crowdin" = "Localizarea IINA este făcută posibilă de Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Evidențiator";
 "guide.basic_settings" = "Setări de bază";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Decalaj subtitrări secundare: %@s înainte";
 "osd.sub_second_hidden" = "Subtitrări secundare ascunse";
 "osd.sub_second_pos" = "Poziție subtitrări secundare: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Subtitrări secundare vizibile";
 "osd.mute" = "Mut";
 "osd.unmute" = "Activează sunetul";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Repetă un singur fișier";
 "osd.playlist_loop" = "Repetă playlist-ul";
 "osd.no_loop" = "Dezactivează repetiția";
+"osd.screenshot.reveal" = "ARATĂ";
+"osd.screenshot.edit" = "MODIFICĂ";
+"osd.screenshot.delete" = "ȘTERGE";
+"osd.sub_choose.prompt" = "Te rog selectează subtitrările pentru descărcare:";
+"osd.sub_choose.cancel" = "ANULEAZĂ";
+"osd.sub_choose.download" = "DESCARCĂ";
 
 "preference.title" = "Preferințe";
 "preference.general" = "General";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "Ultima versiune este %@. Aveți %@. Doriți să actualizați?";
 "alert.plugin_permission" = "Această extensie necesită următoarele permisiuni. Vă rugăm să le revizuiți înainte de a continua.";
 "alert.plugin_permission_added" = "Această actualizare necesită permisiuni suplimentare. Vă rugăm să le revizuiți înainte de a continua.";
-"alert.install_plugin_macos_11.title" = "Install plugin from GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "%@ în total";
 "playlist.total_length_with_selected" = "%@ din %@ selectat";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Atribuire de taste";
 "keymapping.message" = "Apasă o tasta pentru a înregistra.";
+"keymapping.select_action" = "Selectează acțiune:";
+"keymapping.enter_command" = "Sau introdu comandă mpv:";
 
 "filter.video_filters" = "Filtre video";
 "filter.audio_filters" = "Filtre audio";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Fără Căutări Recente";
 "history_window.search.recents_title" = "Căutări Recente";
 "history_window.search.clear_recents" = "Șterge Recente";
+
+// Guide window
+"guide_window.website" = "Site web";
+"guide_window.fail" = "Eșuare încărcare evidențieri. Te rugam sa vizitezi site-ul nostru https://iina.io pentru mai multe informații.";
+"guide_window.continue" = "Continuă";
+
+// Font picker
+"font_picker.title" = "Alege un Font";
+"font_picker.choose" = "Alege un font:";
+"font_picker.filter" = "Scrie pentru a filtra…";
+"font_picker.family" = "Familie";
+"font_picker.typeface" = "Font";
+"font_picker.preview" = "Previzualizare";
+"font_picker.test" = "Test";
+"font_picker.other" = "Sau introdu numele fontului:";
+"font_picker.cancel" = "Anulează";
+"font_picker.ok" = "OK";
 
 // Sidebar
 

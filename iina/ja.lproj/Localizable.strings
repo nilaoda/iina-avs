@@ -22,6 +22,13 @@
 "input.value_is_empty" = "値は空欄にできません。";
 "input.already_exists" = "値はすでに存在します。";
 
+// About Window
+"about.title" = "IINAについて";
+"about.license" = "ライセンス";
+"about.contributors" = "コントリビュータ";
+"about.credits" = "クレジット";
+"about.crowdin" = "IINAのローカリゼーションはCrowdinによって提供されています。";
+
 // Guide Window
 "guide.highlights" = "ハイライト";
 "guide.basic_settings" = "基本設定";
@@ -55,7 +62,7 @@
 "inspector.video_format" = "フォーマット";
 "inspector.video_codec" = "コーデック";
 "inspector.video_hw_decoder" = "HWデコーダ";
-"inspector.video_primaries" = "原色";
+"inspector.video_primaries" = "カラープライマリ";
 "inspector.video_colorspace" = "色空間";
 "inspector.video_pixel_format" = "ピクセルフォーマット";
 "inspector.video_driver" = "ドライバ";
@@ -93,10 +100,10 @@
 "inspector.file_duration" = "再生時間";
 "inspector.file_chapters" = "チャプタ数";
 "inspector.file_editions" = "エディション";
-"inspector.status_avsync_diff" = "A/V同期誤差";
-"inspector.status_total_avsync" = "合計A/V同期";
-"inspector.status_dropped_frames" = "ドロップフレーム";
-"inspector.status_mistimed_frames" = "タイミングずれフレーム";
+"inspector.status_avsync_diff" = "A/V同期差分";
+"inspector.status_total_avsync" = "A/V同期（合計）";
+"inspector.status_dropped_frames" = "ドロップフレーム数";
+"inspector.status_mistimed_frames" = "タイミングずれフレーム数";
 "inspector.status_display_fps" = "表示FPS";
 "inspector.status_estimated_output_fps" = "推定出力FPS";
 "inspector.status_estimated_display_fps" = "推定表示FPS";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "副字幕のディレイ: %@秒早く";
 "osd.sub_second_hidden" = "副字幕を非表示";
 "osd.sub_second_pos" = "副字幕の位置: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "副字幕を表示";
 "osd.mute" = "ミュート";
 "osd.unmute" = "ミュートを解除";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "1個のファイルを繰り返し再生";
 "osd.playlist_loop" = "プレイリストを繰り返し再生";
 "osd.no_loop" = "繰り返し再生を無効にする";
+"osd.screenshot.reveal" = "表示";
+"osd.screenshot.edit" = "編集";
+"osd.screenshot.delete" = "削除";
+"osd.sub_choose.prompt" = "ダウンロードする字幕をクリックして選択してください:";
+"osd.sub_choose.cancel" = "キャンセル";
+"osd.sub_choose.download" = "ダウンロード";
 
 "preference.title" = "設定";
 "preference.general" = "一般";
@@ -414,8 +428,6 @@
 "alert.plugin_update_found.message" = "最新バージョンは%@です。 現在使用中のバージョンは%@です。アップデートしますか?";
 "alert.plugin_permission" = "このプラグインには次のアクセス権が必要です。続行する前に確認してください。";
 "alert.plugin_permission_added" = "このアップデートには追加のアクセス権が必要です。続行する前に確認してください。";
-"alert.install_plugin_macos_11.title" = "GitHubから新しいプラグインをインストール";
-"alert.install_plugin_macos_11.message" = "ユーザ/リポジトリのフォーマットを使用するか、完全なGitHub URLを入力してください。プラグインストアは macOS 11では利用できません。 最高の体験を得るには、新しいシステムをお勧めします。";
 
 "playlist.total_length" = "合計%@件";
 "playlist.total_length_with_selected" = "%@件（%@件中）を選択";
@@ -452,6 +464,8 @@
 
 "keymapping.title" = "キーマッピング";
 "keymapping.message" = "記録するには、任意のキーを押します。";
+"keymapping.select_action" = "アクションを選択:";
+"keymapping.enter_command" = "またはmpvコマンドを入力:";
 
 "filter.video_filters" = "ビデオフィルタ";
 "filter.audio_filters" = "オーディオフィルタ";
@@ -576,6 +590,23 @@
 "history_window.search.no_recents" = "検索履歴はありません";
 "history_window.search.recents_title" = "検索履歴";
 "history_window.search.clear_recents" = "履歴を消去";
+
+// Guide window
+"guide_window.website" = "Webサイト";
+"guide_window.fail" = "ハイライト情報を読み込めませんでした。詳しくは https://iina.io にアクセスしてください。";
+"guide_window.continue" = "続ける";
+
+// Font picker
+"font_picker.title" = "フォントを選択";
+"font_picker.choose" = "フォントを選択:";
+"font_picker.filter" = "入力して絞り込む…";
+"font_picker.family" = "フォントファミリー";
+"font_picker.typeface" = "書体";
+"font_picker.preview" = "プレビュー";
+"font_picker.test" = "フォントをテスト";
+"font_picker.other" = "またはフォント名を入力:";
+"font_picker.cancel" = "キャンセル";
+"font_picker.ok" = "OK";
 
 // Sidebar
 
