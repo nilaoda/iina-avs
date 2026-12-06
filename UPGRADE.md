@@ -2,10 +2,10 @@
 
 ## 版本与代码状态
 
-- IINA：合入上游 `v1.5.0`，保留 AVS 分支的自定义 libmpv gpu-next 渲染和截图设置。
-- FFmpeg：`9.0.2`；mpv：`v0.41.0`，继续应用本地 Render API gpu-next 补丁。
-- 上游 mpv 的 gpu-next Render API PR [#16818](https://github.com/mpv-player/mpv/pull/16818) 在本次检查时仍未合并。
-- 两个升级分支分别为 `feature/iina-1.5-ffmpeg-9` 和 `feature/ffmpeg-9.0.1`。
+- IINA：合入上游 `develop` 至 `faaf6750`，保留 AVS 分支的自定义 libmpv gpu-next 渲染和截图设置。
+- FFmpeg：`9.0.2`；mpv：`v0.42.0`，继续应用本地 Render API gpu-next 补丁。
+- 自定义 gpu-next Render API 源自 mpv PR [#16818](https://github.com/mpv-player/mpv/pull/16818)，后端参数编号为 `23`，保留上游 D3D11 使用的 `21`、`22`。
+- IINA 升级分支为 `feature/mpv-042-upstream`；对应依赖升级已通过 `mpv-iina-avs` PR [#34](https://github.com/nilaoda/mpv-iina-avs/pull/34) 合入。
 
 ## Actions 验证顺序
 
@@ -13,7 +13,7 @@
 2. 在 `iina-avs` 推送经确认的升级代码后，运行 **Build IINA from custom libmpv bundle**，`bundle_repo` 使用 `nilaoda/mpv-iina-avs`，`bundle_tag` 填第一步的 tag。首次验证建议 `publish_release=false`。
 3. 下载两种架构的 IINA 产物，验证启动、正常播放、AVS 系列及 Audio Vivid、HDR/Dolby Vision、PNG/JXL/AVIF 截图。
 
-依赖包必须包含 FFmpeg 9.0.2 的动态库、对应头文件和 `bundle.json`。旧版 9.0.1 / 8.1 release 不能用于当前配置；留空 `bundle_tag` 会选择 latest，首次运行应明确指定新 tag。
+依赖包必须包含 FFmpeg 9.0.2、定制 mpv 0.42.0 的动态库、对应头文件和 `bundle.json`。旧版 mpv 0.41.0 或 FFmpeg 9.0.1 / 8.1 release 不能用于当前配置；留空 `bundle_tag` 会选择 latest，首次运行应明确指定新 tag。
 
 `other/custom_bundle.py` 在编译前验证版本、架构和动态库依赖，同步对应头文件并生成 Xcode 动态库引用。构建后再次验证 app。FFmpeg ABI 为 avcodec/avformat/avdevice 63、avutil 61、avfilter 12、swresample 7、swscale 10。
 
@@ -37,6 +37,14 @@
 - 保留定制 gpu-next 渲染、截图、HDR/SDR 映射及下混限幅与旧配置迁移；Xcode 工程保留上游资源调整，并重新生成现有 74 个定制动态库引用。
 - 新增的侧栏标签 `role` API 沿用 `MACOS_27_AVAILABLE` 条件编译保护，以兼容工作流使用的 Xcode 26.5。
 - 上游本地化改用语言白名单，移除了部分语言资源；简体、繁体中文保留，新增粤语。
+
+## 2026-12-06 上游与 mpv 0.42 同步
+
+- 合入上游 `develop` 至 `faaf6750`，包含副字幕缩放、全屏动画优化、插件关闭崩溃修复和界面资源整理。
+- 逐项对照合并前代码，保留 gpu-next 初始化、VO 截图路径、AV1 硬解白名单、MP4 轨道名称回退、SDR 色彩标记、HDR 映射目标、下混限幅和旧配置迁移；SDK 兼容保护也保留。
+- 自定义 bundle 构建入口继续保留，编译前从同一依赖包同步头文件和动态库，并按实际文件名生成 Xcode 引用，不创建跨 FFmpeg ABI 的兼容别名。
+- 对应依赖 release 为 `mpv-iina-avs-ffmpeg-9.0.2-mpv-v0.42.0-20261206-055122`，arm64 和 x86_64 构建均已成功。依赖包含 libplacebo 7.387.0，IINA 的后端参数校验同步更新为 `23`。
+- 本地 libmpv 的 VideoToolbox 渲染、PNG/JXL/AVIF 截图和 17 项 ICC/HDR/SDR/色调映射检查通过。IINA 已同步正式发布的 arm64 依赖包；完整应用编译和发布由 Actions 使用 Xcode 26.5 验证。
 
 ## 已完成的本地验证
 

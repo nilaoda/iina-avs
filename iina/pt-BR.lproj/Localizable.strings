@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Valor não pode ser vazio.";
 "input.already_exists" = "Valor já existe.";
 
+// About Window
+"about.title" = "Sobre";
+"about.license" = "Licença";
+"about.contributors" = "Colaboradores";
+"about.credits" = "Créditos";
+"about.crowdin" = "A tradução do IINA é mantida pelo Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Destaques";
 "guide.basic_settings" = "Configurações Básicas";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Atraso de Subtítulo Secundário: %@s Anteriores";
 "osd.sub_second_hidden" = "Legendas Secundárias Ocultas";
 "osd.sub_second_pos" = "Posição do Subtítulo Secundário: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Legendas Secundárias Visíveis";
 "osd.mute" = "Sem Audio";
 "osd.unmute" = "Audio Ligado";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Repetir Arquivo Único";
 "osd.playlist_loop" = "Repetir Lista de Reprodução";
 "osd.no_loop" = "Desabilitar Repetrição";
+"osd.screenshot.reveal" = "REVELAR";
+"osd.screenshot.edit" = "EDITAR";
+"osd.screenshot.delete" = "EXCLUIR";
+"osd.sub_choose.prompt" = "Clique para selecionar as legendas para download:";
+"osd.sub_choose.cancel" = "CANCELAR";
+"osd.sub_choose.download" = "BAIXAR";
 
 "preference.title" = "Preferencias";
 "preference.general" = "Geral";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "A versão mais recente é %@. Você tem %@. Gostaria de atualizar?";
 "alert.plugin_permission" = "Este plugin requer as seguintes permissões. Por favor, revise-as antes de prosseguir.";
 "alert.plugin_permission_added" = "Esta atualização requer permissões adicionais. Por favor, revise-as antes de prosseguir.";
-"alert.install_plugin_macos_11.title" = "Install plugin from GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "%@ do total";
 "playlist.total_length_with_selected" = "%@ de %@ selecionado";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Mapeamento de teclas";
 "keymapping.message" = "Pressione algo para iniciar gravação.";
+"keymapping.select_action" = "Selecionar ação:";
+"keymapping.enter_command" = "Ou insira o comando mvp:";
 
 "filter.video_filters" = "Filtros de Video";
 "filter.audio_filters" = "Filtros de Audio";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Nenhuma busca recente";
 "history_window.search.recents_title" = "Buscas Recentes";
 "history_window.search.clear_recents" = "Limpar Recentes";
+
+// Guide window
+"guide_window.website" = "Site";
+"guide_window.fail" = "Falha ao carregar os destaques. Por favor, visite nosso site https://iina.io para mais informações.";
+"guide_window.continue" = "Continuar";
+
+// Font picker
+"font_picker.title" = "Escolher Fonte";
+"font_picker.choose" = "Escolha uma fonte:";
+"font_picker.filter" = "Tipo a filtrar…";
+"font_picker.family" = "Família";
+"font_picker.typeface" = "Fontes";
+"font_picker.preview" = "Visualização";
+"font_picker.test" = "Teste";
+"font_picker.other" = "Ou digite o nome da fonte:";
+"font_picker.cancel" = "Cancelar";
+"font_picker.ok" = "OK";
 
 // Sidebar
 

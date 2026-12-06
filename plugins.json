@@ -18,6 +18,18 @@
     "id": "com.yorkyang2333.AnimeEnhancer"
   },
   {
+    "name": "AudioBoost",
+    "url": "https://github.com/Mo-Shakib/iina-audioboost",
+    "desc": "Offline dialogue clarity, dynamic compression, volume gain, bass adjustment, and peak limiting.",
+    "id": "org.audioboost.iina"
+  },
+  {
+    "name": "Auto Crop",
+    "url": "https://github.com/roody102/iina-auto-crop",
+    "desc": "Remove top and bottom black bars in local videos for ultrawide viewing, with optional manual Forced Crop; requires FFmpeg/FFprobe.",
+    "id": "pl.roody102.iina.autocrop-ultrawide"
+  },
+  {
     "name": "Auto Skip",
     "url": "https://github.com/pangziqiang/iina-auto-skip",
     "desc": "Automatically skip intro and outro sections with visual drag-to-set overlay.",
@@ -28,12 +40,6 @@
     "url": "https://github.com/glechic/iina-bilingual-audio",
     "desc": "Play two audio tracks with left/right channel separation for bilingual viewing.",
     "id": "com.bilingual-audio.iina-plugin"
-  },
-  {
-    "name": "Bookmarks",
-    "url": "https://github.com/wyattowalsh/iina-plugin-bookmarks",
-    "desc": "Save and manage video timestamps.",
-    "id": "com.wyattowalsh.iina-plugin-bookmarks"
   },
   {
     "name": "Bookmarks Pro",
@@ -58,6 +64,12 @@
     "url": "https://github.com/Arnav12S/iina-contentplay",
     "desc": "Search movies/series, resolve instant Real-Debrid streams via Stremio, then play a whole season as a playlist.",
     "id": "com.arnav.contentplay"
+  },
+  {
+    "name": "CueJump",
+    "url": "https://github.com/HomerHm/iina-cuejump",
+    "desc": "List every subtitle line in a sidebar: search it, click to jump.",
+    "id": "io.github.homerhm.iina-cuejump"
   },
   {
     "name": "Danmaku",
@@ -94,6 +106,12 @@
     "url": "https://github.com/qktechies/iina-plugin-file-viewer",
     "desc": "bookmark folders, browse directory contents, and play video files directly within IINA.",
     "id": "com.qkong.iina-plugin-file-viewer"
+  },
+  {
+    "name": "Hanzi Lens",
+    "url": "https://github.com/zollans/hanzi-lens-iina",
+    "desc": "Interactive Chinese subtitles: Pinyin or Jyutping over each character, click-to-look-up dictionary cards, and an English line from the file's English track or on-device translation.",
+    "id": "io.github.hanzilens"
   },
   {
     "name": "HDR Screenshot",
@@ -138,10 +156,22 @@
     "id": "io.github.lenadweb.keystone"
   },
   {
+    "name": "last.fm Scrobbler",
+    "url": "https://github.com/tueksta/iina-lastfm-scrobbler-plugin",
+    "desc": "Scrobble your music to last.fm.",
+    "id": "io.github.tueksta.iina-lastfm"
+  },
+  {
     "name": "ListenBrainz Scrobbler",
     "url": "https://git.notfire.cc/notfire/iina-listenbrainz",
     "desc": "Scrobble your music to ListenBrainz.",
     "id": "cc.notfire.iina-listenbrainz"
+  },
+  {
+    "name": "LocalSub for IINA",
+    "url": "https://github.com/junghyukhan/iina-localsub",
+    "desc": "Generate subtitles locally without interrupting playback.",
+    "id": "io.localsub.iina"
   },
   {
     "name": "MarkIINA",
@@ -238,6 +268,12 @@
     "url": "https://github.com/i3p9/iina-trakt-scrobbler",
     "desc": "Trakt.tv scrobbler plugin for IINA.",
     "id": "io.github.fahim.iinatraktscrobbler"
+  },
+  {
+    "name": "Twin Subs",
+    "url": "https://github.com/mtdrabek/iina-twin-subs",
+    "desc": "Makes the top (secondary) subtitles look like the bottom ones.",
+    "id": "dev.mtdrabek.iina-twin-subs"
   },
   {
     "name": "Verba Connect",

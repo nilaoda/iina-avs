@@ -66,7 +66,7 @@ def validate_bundle(root, arch, ffmpeg_version, mpv_ref):
         if not (root / f'lib{name}.{major}.dylib').is_file():
             raise ValueError(f'Missing lib{name}.{major}.dylib')
     render_header = (root / 'include/mpv/render.h').read_text()
-    if not re.search(r'MPV_RENDER_PARAM_BACKEND\s*=\s*21', render_header):
+    if not re.search(r'MPV_RENDER_PARAM_BACKEND\s*=\s*23', render_header):
         raise ValueError('libmpv headers do not support the gpu-next backend')
     if not (root / 'libmpv.2.dylib').is_file():
         raise ValueError('Missing libmpv.2.dylib')
@@ -166,7 +166,7 @@ def main():
     command.add_argument('--repo', type=Path, default=Path(__file__).resolve().parent.parent)
     command.add_argument('--arch', choices=('arm64', 'x86_64'), required=True)
     command.add_argument('--ffmpeg-version', default='9.0.2')
-    command.add_argument('--mpv-ref', default='v0.41.0')
+    command.add_argument('--mpv-ref', default='v0.42.0')
     command.set_defaults(run=prepare)
     command = commands.add_parser('verify-app')
     command.add_argument('--app', type=Path, required=True)

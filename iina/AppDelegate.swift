@@ -155,7 +155,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, SPUUpdaterDelegate {
     if thermalState != .nominal {
       Logger.log("Thermal state: \(thermalState)")
     }
-    if #available(macOS 12, *), ProcessInfo.processInfo.isLowPowerModeEnabled {
+    if ProcessInfo.processInfo.isLowPowerModeEnabled {
       Logger.log("Low Power Mode is active")
     }
   }
@@ -631,7 +631,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, SPUUpdaterDelegate {
       }
       // If still logged in to subtitle providers then continue waiting.
       guard !OnlineSubtitle.loggedIn else { return }
-      // If still still saving playback history then continue waiting.
+      // If still saving playback history then continue waiting.
       guard HistoryController.shared.tasksOutstanding == 0 else { return }
       // All players have shutdown. No longer logged into an online subtitles provider and saving of
       // playback history has finished.
@@ -779,7 +779,6 @@ class AppDelegate: NSObject, NSApplicationDelegate, SPUUpdaterDelegate {
   /// This is about conformance to [NSSecureCoding](https://developer.apple.com/documentation/foundation/nssecurecoding)
   /// which protects against object substitution attacks. If an application does not implement this method then a warning will be emitted
   /// reporting secure coding is not enabled for restorable state.
-  @available(macOS 12.0, *)
   @MainActor func applicationSupportsSecureRestorableState(_ app: NSApplication) -> Bool { true }
 
   // MARK: - Accept dropped string and URL
@@ -1518,7 +1517,7 @@ class RemoteCommandController {
       // the FORWARD and REWIND media keys. The preferredIntervals values are set based on the mpv
       // commands assigned to those keys. The Now Playing module may display the interval in the
       // seek backward and seek forward buttons causing the value displayed in the Now Playing
-      // module buttons to to be out of date. Merely updating the preferredIntervals values is
+      // module buttons to be out of date. Merely updating the preferredIntervals values is
       // insufficient to get the Now Playing module to update its buttons. Support for media keys
       // and remote commands must be disabled and then re-enabled.
       log("Restarting support for remote commands due to changes to key bindings")

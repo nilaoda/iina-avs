@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Value cannot be empty.";
 "input.already_exists" = "Value already exists.";
 
+// About Window
+"about.title" = "Tietoja";
+"about.license" = "Lisenssi";
+"about.contributors" = "Osallistujat";
+"about.credits" = "Kiitokset";
+"about.crowdin" = "IINA localization is powered by Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Kohokohdat";
 "guide.basic_settings" = "Perusasetukset";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Secondary Subtitle Delay: %@s Earlier";
 "osd.sub_second_hidden" = "Secondary Subtitles Hidden";
 "osd.sub_second_pos" = "Secondary Subtitle Position: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Secondary Subtitles Visible";
 "osd.mute" = "Mykistä";
 "osd.unmute" = "Poista mykistys";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Loop Single File";
 "osd.playlist_loop" = "Loop Playlist";
 "osd.no_loop" = "Disable Looping";
+"osd.screenshot.reveal" = "NÄYTÄ";
+"osd.screenshot.edit" = "MUOKKAA";
+"osd.screenshot.delete" = "POISTA";
+"osd.sub_choose.prompt" = "Klikkaa valitaksesi ladattavat tekstitykset:";
+"osd.sub_choose.cancel" = "PERUUTA";
+"osd.sub_choose.download" = "LATAA";
 
 "preference.title" = "Asetukset";
 "preference.general" = "Yleiset";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "The latest version is %@. You have %@. Would you like to update?";
 "alert.plugin_permission" = "This plugin requires the following permissions. Please review them before proceeding.";
 "alert.plugin_permission_added" = "This update requires additional permissions. Please review them before proceeding.";
-"alert.install_plugin_macos_11.title" = "Install plugin from GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "%@ yhteensä";
 "playlist.total_length_with_selected" = "%@ / %@ valittu";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Näppäinmääritykset";
 "keymapping.message" = "Tallenna painamalla mitä tahansa näppäintä.";
+"keymapping.select_action" = "Valitse toiminto:";
+"keymapping.enter_command" = "Tai kirjoita mpv-komento:";
 
 "filter.video_filters" = "Videosuodattimet";
 "filter.audio_filters" = "Äänisuodattimet";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Ei viimeisimpiä hakuja";
 "history_window.search.recents_title" = "Viimeisimmät haut";
 "history_window.search.clear_recents" = "Tyhjennä viimeisimpien luettelo";
+
+// Guide window
+"guide_window.website" = "Verkkosivusto";
+"guide_window.fail" = "Kohokohtien lataaminen epäonnistui. Käy sivuillamme https://iina.io saadaksesi lisätietoja.";
+"guide_window.continue" = "Jatka";
+
+// Font picker
+"font_picker.title" = "Valitse kirjasintyyppi";
+"font_picker.choose" = "Valitse kirjasintyyppi:";
+"font_picker.filter" = "Kirjoita suodattaaksesi…";
+"font_picker.family" = "Kirjasinperhe";
+"font_picker.typeface" = "Kirjasinlaji";
+"font_picker.preview" = "Esikatselu";
+"font_picker.test" = "Kokeile";
+"font_picker.other" = "Tai syötä kirjasimen nimi:";
+"font_picker.cancel" = "Peruuta";
+"font_picker.ok" = "OK";
 
 // Sidebar
 

@@ -22,6 +22,13 @@
 "input.value_is_empty" = "El valor no puede estar vacío.";
 "input.already_exists" = "El valor ya existe.";
 
+// About Window
+"about.title" = "Acerca de";
+"about.license" = "Licencia";
+"about.contributors" = "Colaboradores";
+"about.credits" = "Créditos";
+"about.crowdin" = "La localización de IINA está gestionada por Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Destacados";
 "guide.basic_settings" = "Configuración básica";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Retraso Secundario de Subtítulos: %@s Antes";
 "osd.sub_second_hidden" = "Subtítulos Secundarios Escondidos";
 "osd.sub_second_pos" = "Posición Secundaria de Subtítulos: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Subtítulos Secundarios Visibles";
 "osd.mute" = "Silenciar";
 "osd.unmute" = "No silenciar";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Leer un solo fichero";
 "osd.playlist_loop" = "Repetir lista de reproducción";
 "osd.no_loop" = "Desactivar bucle";
+"osd.screenshot.reveal" = "REVELAR";
+"osd.screenshot.edit" = "EDITAR";
+"osd.screenshot.delete" = "ELIMINAR";
+"osd.sub_choose.prompt" = "Por favor, haga clic para seleccionar los subtítulos a descargar:";
+"osd.sub_choose.cancel" = "CANCELAR";
+"osd.sub_choose.download" = "DESCARGAR";
 
 "preference.title" = "Preferencias";
 "preference.general" = "General";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "La última versión es %@. Tienes la versión %@. ¿Desea actualizarla?";
 "alert.plugin_permission" = "Este plugin requiere los siguientes permisos. Por favor, revíselos antes de continuar.";
 "alert.plugin_permission_added" = "Esta actualización requiere permisos adicionales. Por favor, revíselos antes de continuar.";
-"alert.install_plugin_macos_11.title" = "Instalar un complemento desde GitHub";
-"alert.install_plugin_macos_11.message" = "Use el formato user/repo o ponga la URL completa de GitHub. La tienda de complementos no está disponible en macOS 11. Un sistema más moderno le dará una mejor experiencia.";
 
 "playlist.total_length" = "%@ en total";
 "playlist.total_length_with_selected" = "%@ de %@ seleccionados";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Asignación de teclas";
 "keymapping.message" = "Pulse cualquier tecla para grabar.";
+"keymapping.select_action" = "Seleccionar acción:";
+"keymapping.enter_command" = "O ingrese el comando mpv:";
 
 "filter.video_filters" = "Filtros de vídeo";
 "filter.audio_filters" = "Filtros de audio";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "No hay búsquedas recientes";
 "history_window.search.recents_title" = "Búsquedas recientes";
 "history_window.search.clear_recents" = "Borrar recientes";
+
+// Guide window
+"guide_window.website" = "Página Web";
+"guide_window.fail" = "Fallo al cargar destacados. Por favor, visite nuestra página web https://iina.io para más información.";
+"guide_window.continue" = "Continuar";
+
+// Font picker
+"font_picker.title" = "Elegir un tipo de letra";
+"font_picker.choose" = "Elegir un tipo de letra:";
+"font_picker.filter" = "Escriba para filtrar…";
+"font_picker.family" = "Familia";
+"font_picker.typeface" = "Familia de tipos de letra";
+"font_picker.preview" = "Vista previa";
+"font_picker.test" = "Prueba";
+"font_picker.other" = "O introduzca el nombre del tipo de letra:";
+"font_picker.cancel" = "Cancelar";
+"font_picker.ok" = "Aceptar";
 
 // Sidebar
 

@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Värde kan inte vara tomt.";
 "input.already_exists" = "Värdet finns redan.";
 
+// About Window
+"about.title" = "Om";
+"about.license" = "Licens";
+"about.contributors" = "Bidragsgivare";
+"about.credits" = "Erkännanden";
+"about.crowdin" = "IINA:s lokalisering drivs av Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Höjdpunkter";
 "guide.basic_settings" = "Grundläggande inställningar";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Sekundär undertextsfördröjning: %@s tidigare";
 "osd.sub_second_hidden" = "Sekundära undertexter dolda";
 "osd.sub_second_pos" = "Sekundär undertextsposition: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Sekundära undertexter synliga";
 "osd.mute" = "Tysta";
 "osd.unmute" = "Tysta av";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Repetera enstaka fil";
 "osd.playlist_loop" = "Repetera spellista";
 "osd.no_loop" = "Inaktivera repetering";
+"osd.screenshot.reveal" = "VISA";
+"osd.screenshot.edit" = "REDIGERA";
+"osd.screenshot.delete" = "RADERA";
+"osd.sub_choose.prompt" = "Vänligen klicka för att välja undertext för nedladdning:";
+"osd.sub_choose.cancel" = "AVBRYT";
+"osd.sub_choose.download" = "LADDA NER";
 
 "preference.title" = "Inställningar";
 "preference.general" = "Allmänt";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "Den senaste versionen är %@. Du har %@. Vill du uppdatera?";
 "alert.plugin_permission" = "Detta tillägget kräver följande behörigheter. Vänligen granska dem innan du fortsätter.";
 "alert.plugin_permission_added" = "Denna uppdateringen kräver ytterligare behörigheter. Vänligen granska dem innan du fortsätter.";
-"alert.install_plugin_macos_11.title" = "Installera plugin från GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "Totalt %@";
 "playlist.total_length_with_selected" = "%@ av %@ markerade";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Kortkommando";
 "keymapping.message" = "Tryck på valfri tangent för att fånga.";
+"keymapping.select_action" = "Välj åtgärd:";
+"keymapping.enter_command" = "Eller ange mpv-kommando:";
 
 "filter.video_filters" = "Videofilter";
 "filter.audio_filters" = "Ljudfilter";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Inga tidigare sökningar";
 "history_window.search.recents_title" = "Senaste sökningar";
 "history_window.search.clear_recents" = "Rensa senaste";
+
+// Guide window
+"guide_window.website" = "Webbplats";
+"guide_window.fail" = "Det gick inte att läsa in höjdpunkter. Vänligen besök vår hemsida https://iina.io för mer information.";
+"guide_window.continue" = "Fortsätt";
+
+// Font picker
+"font_picker.title" = "Välj typsnitt";
+"font_picker.choose" = "Välj typsnitt:";
+"font_picker.filter" = "Skriv för att filtrera…";
+"font_picker.family" = "Familj";
+"font_picker.typeface" = "Variant";
+"font_picker.preview" = "Förhandsvisning";
+"font_picker.test" = "Test";
+"font_picker.other" = "Eller ange typsnittets namn:";
+"font_picker.cancel" = "Avbryt";
+"font_picker.ok" = "OK";
 
 // Sidebar
 

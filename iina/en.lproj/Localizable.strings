@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Value cannot be empty.";
 "input.already_exists" = "Value already exists.";
 
+// About Window
+"about.title" = "About";
+"about.license" = "License";
+"about.contributors" = "Contributors";
+"about.credits" = "Credits";
+"about.crowdin" = "IINA localization is powered by Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Highlights";
 "guide.basic_settings" = "Basic Settings";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Secondary Subtitle Delay: %@s Earlier";
 "osd.sub_second_hidden" = "Secondary Subtitles Hidden";
 "osd.sub_second_pos" = "Secondary Subtitle Position: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Secondary Subtitles Visible";
 "osd.mute" = "Mute";
 "osd.unmute" = "Unmute";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Loop Single File";
 "osd.playlist_loop" = "Loop Playlist";
 "osd.no_loop" = "Disable Looping";
+"osd.screenshot.reveal" = "REVEAL";
+"osd.screenshot.edit" = "EDIT";
+"osd.screenshot.delete" = "DELETE";
+"osd.sub_choose.prompt" = "Please click to select subtitles to download:";
+"osd.sub_choose.cancel" = "CANCEL";
+"osd.sub_choose.download" = "DOWNLOAD";
 
 "preference.title" = "Settings";
 "preference.general" = "General";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "The latest version is %@. You have %@. Would you like to update?";
 "alert.plugin_permission" = "This plugin requires the following permissions. Please review them before proceeding.";
 "alert.plugin_permission_added" = "This update requires additional permissions. Please review them before proceeding.";
-"alert.install_plugin_macos_11.title" = "Install plugin from GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "%@ in total";
 "playlist.total_length_with_selected" = "%@ of %@ selected";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Key Mapping";
 "keymapping.message" = "Press any key to record.";
+"keymapping.select_action" = "Select action:";
+"keymapping.enter_command" = "Or enter mpv command:";
 
 "filter.video_filters" = "Video Filters";
 "filter.audio_filters" = "Audio Filters";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "No Recent Searches";
 "history_window.search.recents_title" = "Recent Searches";
 "history_window.search.clear_recents" = "Clear Recents";
+
+// Guide window
+"guide_window.website" = "Website";
+"guide_window.fail" = "Failed to load highlights. Please visit our website https://iina.io for more information.";
+"guide_window.continue" = "Continue";
+
+// Font picker
+"font_picker.title" = "Choose a Font";
+"font_picker.choose" = "Choose a font:";
+"font_picker.filter" = "Type to filter…";
+"font_picker.family" = "Family";
+"font_picker.typeface" = "Typeface";
+"font_picker.preview" = "Preview";
+"font_picker.test" = "Test";
+"font_picker.other" = "Or enter the font name:";
+"font_picker.cancel" = "Cancel";
+"font_picker.ok" = "OK";
 
 // Sidebar
 
@@ -1074,3 +1105,7 @@
 "settings.$toThe" = "to the";
 "settings.$top" = "top";
 "settings.$ytdlWarning" = "The Online Media plugin has additional features such as switching quality and video downloading. IINA will use the plugin if it's installed and enabled. The settings below only work if the plugin is not available.";
+"settings.$PluginUpToDate" = "All plugins are up to date.";
+"settings.$ErrorCheckingUpdates" = "Error checking for updates.";
+"settings.$UpdateAvailable" = "Plugin updates available: %@";
+"settings.$CheckForUpdates" = "Checking for updates…";

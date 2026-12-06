@@ -22,6 +22,13 @@
 "input.value_is_empty" = "Værdien kan ikke være tom.";
 "input.already_exists" = "Værdien findes allerede.";
 
+// About Window
+"about.title" = "Om";
+"about.license" = "Licens";
+"about.contributors" = "Bidragsydere";
+"about.credits" = "Tak til";
+"about.crowdin" = "IINA oversættelse er drevet af Crowdin.";
+
 // Guide Window
 "guide.highlights" = "Højdepunkter";
 "guide.basic_settings" = "Grundlæggende indstillinger";
@@ -176,6 +183,7 @@
 "osd.sub_second_delay.earlier" = "Forsinkelse af sekundære undertekster: %@s tidligere";
 "osd.sub_second_hidden" = "Sekundære undertekster er skjulte";
 "osd.sub_second_pos" = "Sekundære underteksters position: %@";
+"osd.sub_second_scale" = "Secondary Subtitle Scale: %@x";
 "osd.sub_second_visible" = "Sekundære undertekster er synlige";
 "osd.mute" = "Lydløs";
 "osd.unmute" = "Lydløs fra";
@@ -214,6 +222,12 @@
 "osd.file_loop" = "Gentag medie";
 "osd.playlist_loop" = "Gentag spilleliste";
 "osd.no_loop" = "Deaktiver gentagelse";
+"osd.screenshot.reveal" = "VIS";
+"osd.screenshot.edit" = "REDIGER";
+"osd.screenshot.delete" = "SLET";
+"osd.sub_choose.prompt" = "Vælg en undertekst til overførsel:";
+"osd.sub_choose.cancel" = "Annuller";
+"osd.sub_choose.download" = "Overførsel";
 
 "preference.title" = "Indstillinger";
 "preference.general" = "Generelt";
@@ -413,8 +427,6 @@
 "alert.plugin_update_found.message" = "Den seneste version er %@. Du har %@. Vil du opdatere?";
 "alert.plugin_permission" = "Denne tilføjelse kræver følgende tilladelser. Tjek dem venligst før du fortsætter.";
 "alert.plugin_permission_added" = "Denne opdatering kræver flere tilladelser. Tjek dem venligst inden du fortsætter.";
-"alert.install_plugin_macos_11.title" = "Install plugin from GitHub";
-"alert.install_plugin_macos_11.message" = "Use the format user/repo or enter the full GitHub URL. The plugin store is not available on macOS 11. A newer system is recommended for the best experience.";
 
 "playlist.total_length" = "%@ i alt";
 "playlist.total_length_with_selected" = "%@ af %@ valgte";
@@ -451,6 +463,8 @@
 
 "keymapping.title" = "Taste kortlægning";
 "keymapping.message" = "Tryk på en vilkårlig tast for at optage.";
+"keymapping.select_action" = "Vælg handling:";
+"keymapping.enter_command" = "Eller vælg mpv-kommando:";
 
 "filter.video_filters" = "Videofiltre";
 "filter.audio_filters" = "Lydfiltre";
@@ -575,6 +589,23 @@
 "history_window.search.no_recents" = "Ingen tidligere søgninger";
 "history_window.search.recents_title" = "Seneste søgninger";
 "history_window.search.clear_recents" = "Tøm seneste";
+
+// Guide window
+"guide_window.website" = "Hjemmeside";
+"guide_window.fail" = "Kunne ikke indlæse højdepunkter. Besøg venligst vores hjemmeside https://iina.io for mere information.";
+"guide_window.continue" = "Fortsæt";
+
+// Font picker
+"font_picker.title" = "Vælg en skrifttype";
+"font_picker.choose" = "Vælg en skrifttype:";
+"font_picker.filter" = "Tast for at filtrere…";
+"font_picker.family" = "Familie";
+"font_picker.typeface" = "Skrifttype";
+"font_picker.preview" = "Forhåndsvisning";
+"font_picker.test" = "Test";
+"font_picker.other" = "Eller indtast navn på skrifttype:";
+"font_picker.cancel" = "Annuller";
+"font_picker.ok" = "OK";
 
 // Sidebar
 
